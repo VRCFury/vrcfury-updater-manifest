@@ -16,10 +16,10 @@
     },
     {
       "id": "com.vrcfury.vrcfury",
-      "latestVersion": "1.1561.0",
-      "hash": "104b9c667021cbe2a9ac6127f90d415bbc66fd7c514586c31d32a04ff574bb03",
+      "latestVersion": "1.1562.0",
+      "hash": "5254fab89724e0b7a47fe6ad2455dd0e4a868cde607982fa949c2170d43c9e1d",
       "displayName": "VRCFury",
-      "latestUpmTargz": "https://github.com/VRCFury/VRCFury/releases/download/com.vrcfury.vrcfury%2F1.1561.0/com.vrcfury.vrcfury-1.1561.0.tgz"
+      "latestUpmTargz": "https://github.com/VRCFury/VRCFury/releases/download/com.vrcfury.vrcfury%2F1.1562.0/com.vrcfury.vrcfury-1.1562.0.tgz"
     },
     {
       "id": "com.vrcfury.installer",
